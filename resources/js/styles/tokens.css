@@ -1,0 +1,13 @@
+:root {
+  --d-bg: #f7f8fa;
+  --d-surface: #fff;
+  --d-border: #e5e7eb;
+  --d-text: #1f2937;
+  --d-muted: #9ca3af;
+  --d-primary: #2563eb;
+  --d-primary-soft: #eff6ff;
+  --d-danger: #dc2626;
+  --d-warning: #d97706;
+  --d-radius: 8px;
+  --d-gap: 16px;
+}

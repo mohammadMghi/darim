@@ -1,0 +1,4 @@
+.badge { padding: 2px 12px; border: 1px solid; border-radius: 4px; font-size: 12px; }
+.badge--danger  { color: var(--d-danger);  border-color: var(--d-danger); }
+.badge--warning { color: var(--d-warning); border-color: var(--d-warning); }
+.badge--neutral { color: #374151;          border-color: #9ca3af; }

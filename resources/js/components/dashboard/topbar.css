@@ -1,0 +1,24 @@
+.topbar { 
+    background-color: #ffff;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: var(--d-gap);
+    height: 93px;
+    padding-right: 25px;
+}
+.topbar__search { position: relative; width: 100%; max-width: 448px; }
+.topbar__search-icon { position: absolute; inset-inline-end: 12px; top: 50%; transform: translateY(-50%); color: var(--d-muted); }
+.topbar__input {
+  width: 100%;
+  padding: 16px 16px;
+  padding-inline-end: 40px;
+  border: 0;
+  border-radius: 999px;
+  background: #eef0f4;
+  font-size: 14px;
+  outline: none;
+}
+.topbar__btn { padding: 16px; border: 0; border-radius: 50%; background: #eef0f4; cursor: pointer; }
+.topbar__btn--alert { color: var(--d-danger); }
+.topbar__btn--primary { color: var(--d-primary); }
